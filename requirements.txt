@@ -1,0 +1,9 @@
+# BioMol3D dependencies
+numpy>=1.23
+matplotlib>=3.6
+scipy>=1.9
+pillow>=9.0
+plotly>=5.0   # optional: enables the draggable browser viewer (--html)
+# Optional: ffmpeg (system binary) is used for MP4 output.
+#   macOS:  brew install ffmpeg
+#   Ubuntu: sudo apt install ffmpeg
